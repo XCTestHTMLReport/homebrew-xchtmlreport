@@ -1,8 +1,8 @@
 class XchtmlreportAT222 < Formula
   desc "XCTestHTMLReport: Xcode-like HTML report for Unit and UI Tests"
   homepage "https://github.com/XCTestHTMLReport/XCTestHTMLReport"
-  url "https://github.com/XCTestHTMLReport/XCTestHTMLReport/archive/refs/tags/2.2.2.tar.gz"
-  sha256 "1d7159e4e66feae6194bec2303690e91db17e2593b597ac0db357942020bf4a9"
+  url "https://github.com/XCTestHTMLReport/XCTestHTMLReport/archive/refs/tags/v4.0.0.tar.gz"
+  sha256 "611b71e1611f5037b081b93890a42d80e0c910ac4be6c9d1bc1dbe4ff7c4a6c4"
   license "MIT"
   head "https://github.com/XCTestHTMLReport/XCTestHTMLReport.git", :branch => "main"
 
